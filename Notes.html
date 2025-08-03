@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOTES</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Notes.css" />
+  </head>
+  <body>
+    <div class="navi">NOTES</div>
+    <div id="bars"></div>
+
+    <button class="new-button">+</button>
+
+    <div class="overlay-background"></div>
+    <div class="overlay">
+      <h2>New Note</h2>
+      <input type="text" id="note-title" placeholder="Title" />
+      <textarea
+        id="note-content"
+        placeholder="Write your note here..."
+      ></textarea>
+      <div class="overlay-buttons">
+        <button class="save-button">Save</button>
+        <button id="cancel-button">Cancel</button>
+      </div>
+    </div>
+
+    <script src="Notes.js"></script>
+  </body>
+</html>
